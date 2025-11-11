@@ -2,12 +2,13 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
 
+:root {
   --background-default: #f5f4f0;
   --border-primary: #d9d9d9;
   --text-primary: #1b1b1b;
   --text-secondary: #333333;
-  --text-tertiary: #696969;
   --text-headline: #e1624f;
   --accent-blue: #0c51a7;
   --accent-orange: #e95e10;
@@ -15,10 +16,136 @@
   --accent-purple: #591b98;
 
   --font-family: "Open Sans", sans-serif;
-  --h1: 36px Bold var(--font-family);
-  --h2: 32px Bold var(--font-family);
-  --h3: 28px Bold var(--font-family);
-  --headline: 16px Bold var(--font-family) capitalize;
-  --paragraph: 16px var(--font-family);
-  --subtitle: 16px Italic var(--font-family);
+  --h1: Bold 36px/1.361111 var(--font-family);
+  --h2: Bold 32px/1.375 var(--font-family);
+  --h3: Bold 28px/1.35714 var(--font-family);
+  --headline: Bold 16px/1.375 var(--font-family);
+  --paragraph: 16px/1.375 var(--font-family);
+  --subtitle: Italic 16px/1.375 var(--font-family);
+}
+
+body {
+  background-color: var(--background-default);
+  font: var(--paragraph);
+}
+
+.container {
+  width: 1120px;
+  margin: 88px auto;
+}
+
+.headline {
+  font: var(--headline);
+  color: var(--text-headline);
+  text-transform: uppercase;
+}
+
+h1 {
+  font: var(--h1);
+  color: var(--text-primary);
+  margin-top: 8px;
+}
+
+.figure {
+  margin: 40px 0;
+  padding: 4px 0;
+}
+
+.figure img,
+ol img {
+  display: block;
+  border-radius: 28px;
+  width: 100%;
+  height: 660px;
+  object-fit: cover;
+}
+
+.figure p {
+  font: var(--subtitle);
+  text-align: center;
+  margin-top: 24px;
+}
+
+section {
+  padding: 64px 0;
+  border-top: 1px solid var(--border-primary);
+}
+
+h2 {
+  font: var(--h2);
+  margin-top: 2px;
+}
+
+h2 + p {
+  margin-top: 8px;
+}
+
+ol {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+ol img {
+  height: 350px;
+}
+
+.cardContent {
+  margin-top: 20px;
+}
+
+.cardContent > li {
+  list-style-position: inside;
+  font: var(--h3);
+  padding-left: 10px;
+}
+
+.cardContent > p {
+  margin-top: 4px;
+}
+
+ul {
+  list-style-type: disc;
+  font-weight: bold;
+  padding-left: 16px;
+}
+
+ul li::marker {
+  color: var(--text-secondary);
+}
+
+.history {
+  color: var(--accent-blue);
+}
+
+.couples {
+  color: var(--accent-purple);
+}
+
+.familys {
+  color: var(--accent-pink);
+}
+
+.budget {
+  color: var(--accent-orange);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 40px 0;
+  background-color: var(--border-primary);
+}
+
+.divider + p {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  margin-top: 58px;
+  color: var(--text-secondary);
+}
+
+footer img {
+  vertical-align: middle;
 }
